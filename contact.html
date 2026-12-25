@@ -120,9 +120,13 @@
           <!-- Form -->
           <div class="form-card reveal" data-delay="1">
             <h3>Send me a message</h3>
-            <p class="form-intro">Fill in the form and choose how you'd like to send it — I'll get back to you as soon as possible.</p>
+            <p class="form-intro">Fill in the form and your message goes straight to my inbox — I'll get back to you as soon as possible.</p>
 
-            <form id="contactForm" novalidate>
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <!-- Web3Forms: delivers every submission to muhammadasimwajid@gmail.com -->
+              <input type="hidden" name="access_key" value="37e4d7c9-f72d-40b0-8f62-92457b21bfe9">
+              <input type="hidden" name="from_name" value="Muhammad Asim Portfolio">
+              <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="form-grid">
                 <div class="field" data-field="name">
                   <label for="cfName">Full Name <span>*</span></label>
@@ -157,10 +161,19 @@
               </div>
 
               <div class="form-actions">
-                <button type="submit" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> Send via Email</button>
+                <button type="submit" id="cfSubmit" class="btn btn-primary"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i><span>Send Message</span></button>
                 <button type="button" id="waSend" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
               </div>
-              <p class="form-note"><i class="fa-solid fa-lock"></i> Your details are only used to reply to your message.</p>
+              <div class="form-status" id="cfStatus" role="status" aria-live="polite">
+                <i class="fa-solid" aria-hidden="true"></i>
+                <span></span>
+              </div>
+              <div class="form-fallback" id="cfFallback" hidden>
+                <span>Or send it directly:</span>
+                <a class="btn btn-ghost btn-sm" id="cfMailto" href="mailto:muhammadasimwajid@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Open email app</a>
+                <a class="btn btn-whatsapp btn-sm" id="cfWaFallback" href="https://wa.me/923719112070" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+              </div>
+              <p class="form-note"><i class="fa-solid fa-lock"></i> Sent directly to my inbox. Your details are only used to reply to you.</p>
             </form>
           </div>
         </div>
