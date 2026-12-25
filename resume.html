@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Asim — Resume (One Page, ATS-Friendly)</title>
+  <meta name="description" content="One-page, ATS-friendly resume of Muhammad Asim — Web Developer and Software Engineer specializing in React, Next.js, Laravel, PHP, Node.js and MySQL.">
+  <meta name="author" content="Muhammad Asim">
+  <meta name="theme-color" content="#05070f">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ============================================================
+       Muhammad Asim — Resume (standalone, ATS-friendly, print-ready)
+       ============================================================ */
+    :root {
+      --ink: #111827;
+      --body: #374151;
+      --muted: #6b7280;
+      --accent: #1d4ed8;
+      --line: #d5dae3;
+      --font-display: "Sora", "Segoe UI", Arial, sans-serif;
+      --font-body: "Inter", "Segoe UI", Arial, sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      padding: 30px 18px 64px;
+      font-family: var(--font-body);
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--body);
+      background-color: #070a16;
+      background-image:
+        radial-gradient(720px 460px at 8% 0%, rgba(99, 102, 241, 0.3), transparent 62%),
+        radial-gradient(680px 460px at 96% 8%, rgba(34, 211, 238, 0.16), transparent 62%),
+        radial-gradient(600px 500px at 50% 110%, rgba(139, 92, 246, 0.16), transparent 62%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+
+    /* ---------- Toolbar (screen only) ---------- */
+    .toolbar {
+      position: sticky;
+      top: 14px;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      max-width: 840px;
+      margin: 0 auto 22px;
+      padding: 9px 10px 9px 20px;
+      border-radius: 999px;
+      background: rgba(10, 14, 28, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 22px 50px -18px rgba(0, 0, 0, 0.7);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+    }
+    .tb-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #c7d2fe;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.2s;
+    }
+    .tb-back:hover { color: #fff; }
+    .tb-back span { font-size: 15px; line-height: 1; }
+    .tb-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+    .tb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #eef2fb;
+      font-family: var(--font-body);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .tb-btn:hover { transform: translateY(-1px); border-color: rgba(129, 140, 248, 0.7); background: rgba(99, 102, 241, 0.18); }
+    .tb-btn.primary {
+      border-color: transparent;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      box-shadow: 0 10px 24px -10px rgba(99, 102, 241, 0.9);
+    }
+    .tb-btn.primary:hover { background: linear-gradient(135deg, #7478f5, #9a6ff8); }
+    .tb-btn:focus-visible, .tb-back:focus-visible { outline: 2px solid #818cf8; outline-offset: 3px; }
+
+    /* ---------- Paper ---------- */
+    .paper {
+      position: relative;
+      width: 100%;
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 46px 54px 38px;
+      background: #ffffff;
+      color: var(--body);
+      border-radius: 6px;
+      box-shadow: 0 50px 110px -34px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    }
+
+    /* ---------- Header ---------- */
+    .r-head {
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .r-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .r-logo {
+      display: block;
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      border-radius: 13px;
+      box-shadow: 0 10px 20px -10px rgba(28, 42, 94, 0.55);
+    }
+    .r-top-text { min-width: 0; }
+    .r-head h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .r-role {
+      margin-top: 5px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    .r-contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 0;
+      margin-top: 10px;
+      font-size: 11.8px;
+      line-height: 1.55;
+      color: var(--body);
+    }
+    .r-contact a { text-decoration: none; }
+    .r-contact a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .r-contact .sep { margin: 0 9px; color: #9ca3af; }
+
+    /* ---------- Sections ---------- */
+    .r-section { margin-bottom: 17px; }
+    .r-section:last-child { margin-bottom: 0; }
+    .r-section h2 {
+      margin: 0 0 8px;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .r-section > p { font-size: 12.4px; line-height: 1.62; }
+
+    .skill-line { font-size: 12.2px; line-height: 1.65; }
+    .skill-line + .skill-line { margin-top: 3px; }
+    .skill-line b {
+      font-family: var(--font-display);
+      font-size: 11.6px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry { margin-bottom: 12px; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .entry-head h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 13.4px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+    .entry-date {
+      font-family: var(--font-mono);
+      font-size: 10.4px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .entry-sub {
+      margin-top: 1px;
+      font-size: 11.7px;
+      font-weight: 600;
+      color: #4b5563;
+    }
+    .entry > p { margin-top: 3px; font-size: 12.2px; line-height: 1.6; }
+    .entry .tech { margin-top: 2px; font-size: 11.2px; color: var(--muted); }
+    .entry .tech b {
+      font-family: var(--font-mono);
+      font-size: 9.8px;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .r-list { display: grid; gap: 4px; margin-top: 6px; }
+    .r-list li { position: relative; padding-left: 14px; font-size: 12.2px; line-height: 1.58; }
+    .r-list li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 7px;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .r-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 10.2px;
+      color: var(--muted);
+    }
+    .r-foot b { color: var(--ink); font-weight: 600; }
+
+    /* ---------- Responsive (screen) ---------- */
+    @media (max-width: 720px) {
+      body { padding: 14px 10px 44px; }
+      .toolbar {
+        position: static;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 20px;
+        padding: 12px;
+        margin-bottom: 14px;
+      }
+      .tb-back { width: 100%; justify-content: center; }
+      .tb-actions { justify-content: center; }
+      .tb-btn { padding: 8px 13px; font-size: 12px; }
+      .paper { padding: 28px 20px 24px; border-radius: 12px; }
+      .r-head h1 { font-size: 25px; }
+      .r-contact .sep { margin: 0 6px; }
+    }
+
+    /* ---------- Print / PDF ---------- */
+    @page { size: A4; margin: 10mm 12mm; }
+    @media print {
+      html, body { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      body { background: #fff !important; padding: 0 !important; margin: 0 !important; font-size: 11.4px; }
+      .toolbar { display: none !important; }
+      .paper {
+        max-width: none;
+        width: auto;
+        margin: 0;
+        padding: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .r-head { padding-bottom: 10px; margin-bottom: 12px; }
+      .r-head h1 { font-size: 25px; }
+      .r-contact { margin-top: 6px; font-size: 10.4px; }
+      .r-section { margin-bottom: 10px; }
+      .r-section h2 { margin-bottom: 5px; padding-bottom: 2px; font-size: 10.2px; }
+      .r-section > p, .entry > p, .r-list li, .skill-line { font-size: 10.6px; line-height: 1.5; }
+      .skill-line b { font-size: 10.2px; }
+      .entry { margin-bottom: 7px; }
+      .entry-head h3 { font-size: 11.4px; }
+      .entry-date { font-size: 9.2px; }
+      .entry-sub { font-size: 10.2px; }
+      .entry .tech { font-size: 9.8px; }
+      .r-list { gap: 2px; margin-top: 3px; }
+      .r-foot { margin-top: 10px; padding-top: 6px; font-size: 9.2px; }
+      .entry, .r-section { break-inside: avoid; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ============ TOOLBAR (hidden when printing) ============ -->
+  <div class="toolbar">
+    <a class="tb-back" href="index.html"><span aria-hidden="true">&larr;</span> Back to Portfolio</a>
+    <div class="tb-actions">
+      <a class="tb-btn" href="cv.html">View CV</a>
+      <button type="button" class="tb-btn" id="downloadHtml">Download HTML</button>
+      <button type="button" class="tb-btn primary" id="printResume">Download PDF</button>
+    </div>
+  </div>
+
+  <!-- ============ RESUME PAPER ============ -->
+  <main class="paper" id="resume">
+    <header class="r-head">
+      <div class="r-top">
+        <img class="r-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik11aGFtbWFkIEFzaW0g4oCUIE1BIG1vbm9ncmFtIj4KICA8dGl0bGU+TXVoYW1tYWQgQXNpbTwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1hVGlsZSIgeDE9IjYiIHkxPSIzIiB4Mj0iNTgiIHkyPSI2MyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM0ZjQ2ZTUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iIzdjM2FlZCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNmI2ZDQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8Y2xpcFBhdGggaWQ9Im1hQ2xpcCI+CiAgICAgIDxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE4Ii8+CiAgICA8L2NsaXBQYXRoPgogIDwvZGVmcz4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxOCIgZmlsbD0idXJsKCNtYVRpbGUpIi8+CiAgPGcgY2xpcC1wYXRoPSJ1cmwoI21hQ2xpcCkiPgogICAgPGVsbGlwc2UgY3g9IjI0IiBjeT0iMCIgcng9IjQ2IiByeT0iMjIiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9Ii4xOCIvPgogICAgPGVsbGlwc2UgY3g9IjY0IiBjeT0iNjYiIHJ4PSI0MCIgcnk9IjE4IiBmaWxsPSIjMDIwNjE3IiBvcGFjaXR5PSIuMjIiLz4KICA8L2c+CiAgPHJlY3QgeD0iMi44IiB5PSIyLjgiIHdpZHRoPSI1OC40IiBoZWlnaHQ9IjU4LjQiIHJ4PSIxNy4yIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8IS0tIENvbnRpbnVvdXMgTUEgbGlnYXR1cmU6IHRoZSBNJ3MgbGFzdCBzdHJva2UgYmVjb21lcyB0aGUgQSdzIGZpcnN0IGxlZyAtLT4KICA8cGF0aCBkPSJNMTIuNSA0MlYyMS41bDkuNjcgMTIuN0wzMS44MyAyMS41VjQybDkuNjctMjAuNUw1MS4xNyA0MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjQuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTM2LjUgMzVoMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI0LjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjUxLjYiIGN5PSIxMi4yIiByPSIyLjkiIGZpbGw9IiMyMmQzZWUiIHN0cm9rZT0iIzBiMTAyMCIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KPC9zdmc+Cg==" width="46" height="46" alt="">
+        <div class="r-top-text">
+          <h1>Muhammad Asim</h1>
+          <p class="r-role">Web Developer &amp; Software Engineer</p>
+        </div>
+      </div>
+      <p class="r-contact">
+        <a href="mailto:muhammadasimwajid@gmail.com">muhammadasimwajid@gmail.com</a><span class="sep">&bull;</span>
+        <a href="tel:+923719112070">+92 371 9112070</a><span class="sep">&bull;</span>
+        <span>Abbottabad, Pakistan</span><span class="sep">&bull;</span>
+        <a href="https://wa.me/923719112070" target="_blank" rel="noopener">wa.me/923719112070</a>
+      </p>
+    </header>
+
+    <section class="r-section">
+      <h2>Professional Summary</h2>
+      <p>Web Developer and Software Engineer with 3+ years of experience building modern, scalable and user-friendly web applications. Full-stack skills across React, Next.js, Laravel, PHP, Node.js and MySQL, with a strong focus on clean UI/UX and maintainable code. Proven record of delivering 15+ projects, from business websites to complete management systems, and working directly with clients from concept to launch.</p>
+    </section>
+
+    <section class="r-section">
+      <h2>Core Skills</h2>
+      <p class="skill-line"><b>Frontend:</b> React, Next.js, JavaScript, TypeScript, Tailwind CSS, HTML5, CSS3, Responsive Design</p>
+      <p class="skill-line"><b>Backend:</b> Laravel, PHP, Node.js, MySQL, REST APIs, Authentication &amp; Access Control</p>
+      <p class="skill-line"><b>Mobile &amp; Design:</b> Flutter, UI/UX Design, Graphic Design</p>
+      <p class="skill-line"><b>Tools &amp; Strengths:</b> Git, GitHub, VS Code, Problem Solving, Clear Communication, Time Management, Team Collaboration</p>
+    </section>
+
+    <section class="r-section">
+      <h2>Professional Experience</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Full-Stack Developer</h3>
+          <span class="entry-date">2022 &mdash; Present</span>
+        </div>
+        <div class="entry-sub">Freelance &amp; Personal Projects &mdash; Remote / Abbottabad, Pakistan</div>
+        <ul class="r-list">
+          <li>Designed and delivered 15+ web projects for clients and personal use, ranging from business websites to complete management systems.</li>
+          <li>Built responsive, high-performance front ends using React, Next.js, JavaScript, TypeScript and Tailwind CSS.</li>
+          <li>Developed secure back ends and APIs with Laravel, PHP and Node.js, backed by well-structured MySQL databases.</li>
+          <li>Managed the full project lifecycle: requirements gathering, design, development, testing, launch and ongoing support.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="r-section">
+      <h2>Key Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Cattle Farm Management System</h3>
+          <span class="entry-date">Dairy Farm Platform</span>
+        </div>
+        <p>Complete dairy farm platform for herd records, daily milk production, breeding, feed inventory and farm finances, with role-based access and clear reporting.</p>
+        <p class="tech"><b>Tech:</b> Laravel, PHP, MySQL, JavaScript, Tailwind CSS</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Factory Management System</h3>
+          <span class="entry-date">Industrial Suite</span>
+        </div>
+        <p>Industrial production system covering production planning, raw materials, staff shifts, maintenance logs and dispatch, giving managers real-time visibility of operations.</p>
+        <p class="tech"><b>Tech:</b> Laravel, PHP, MySQL, JavaScript</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Home Management System</h3>
+          <span class="entry-date">Smart Home Platform</span>
+        </div>
+        <p>Smart home platform uniting connected devices, household tasks, utility bills and family accounts in one intuitive dashboard with reminders and notifications.</p>
+        <p class="tech"><b>Tech:</b> React, Node.js, MySQL, JavaScript</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Personal Portfolio Website</h3>
+          <span class="entry-date">Web Platform</span>
+        </div>
+        <p>Responsive multi-page portfolio with filterable project case studies, animated skills, a validated contact form and printable CV and resume pages.</p>
+        <p class="tech"><b>Tech:</b> HTML5, CSS3, JavaScript</p>
+      </div>
+    </section>
+
+    <section class="r-section">
+      <h2>Education &amp; Professional Development</h2>
+      <!-- TODO: Add your degree, institute and year here if you have one. -->
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Continuous Learning &amp; Self-Driven Training</h3>
+          <span class="entry-date">Ongoing</span>
+        </div>
+        <p>Modern web development, software engineering and UI/UX design learned through real client projects and continuous study of current frameworks and best practices.</p>
+      </div>
+    </section>
+
+    <section class="r-section">
+      <h2>Services</h2>
+      <p>Web Development &bull; Software Development &bull; UI/UX Design &bull; Digital Marketing &bull; SEO Optimization &bull; Graphic Design</p>
+    </section>
+
+    <footer class="r-foot">
+      <span><b>Muhammad Asim</b> &middot; Resume</span>
+      <span>References available upon request</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var printBtn = document.getElementById('printResume');
+      if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+      var downloadBtn = document.getElementById('downloadHtml');
+      if (downloadBtn) {
+        downloadBtn.addEventListener('click', function () {
+          var clone = document.documentElement.cloneNode(true);
+          var toolbar = clone.querySelector('.toolbar');
+          if (toolbar) toolbar.remove();
+          clone.querySelectorAll('script').forEach(function (s) { s.remove(); });
+          var html = '<!DOCTYPE html>\n' + clone.outerHTML;
+          var blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = 'Muhammad-Asim-Resume.html';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

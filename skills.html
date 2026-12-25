@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills — Muhammad Asim | Web Developer &amp; Software Engineer</title>
+  <meta name="description" content="Technical skills of Muhammad Asim: React, Next.js, JavaScript, TypeScript, Tailwind CSS, Laravel, PHP, Node.js, MySQL, Flutter, UI/UX design and more.">
+  <meta name="author" content="Muhammad Asim">
+  <meta name="theme-color" content="#05070f">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Muhammad Asim — Home">
+        <img class="logo-mark" src="assets/img/logo-mark.svg" width="42" height="42" alt="">
+        <span class="logo-text"><strong>Muhammad Asim</strong><small>Web Developer</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i>Home</a>
+        <a href="about.html"><i class="fa-regular fa-user" aria-hidden="true"></i>About</a>
+        <a href="skills.html" class="active" aria-current="page"><i class="fa-solid fa-code" aria-hidden="true"></i>Skills</a>
+        <a href="projects.html"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>Projects</a>
+        <a href="services.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Services</a>
+        <a href="experience.html"><i class="fa-solid fa-timeline" aria-hidden="true"></i>Experience</a>
+        <a href="contact.html"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i>Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm header-cta">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Mobile">
+      <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="about.html"><i class="fa-regular fa-user"></i>About</a>
+      <a href="skills.html" class="active"><i class="fa-solid fa-code"></i>Skills</a>
+      <a href="projects.html"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+      <a href="services.html"><i class="fa-solid fa-briefcase"></i>Services</a>
+      <a href="experience.html"><i class="fa-solid fa-timeline"></i>Experience</a>
+      <a href="contact.html"><i class="fa-regular fa-comment-dots"></i>Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="cv.html" class="btn btn-ghost btn-sm"><i class="fa-regular fa-file-lines"></i> View CV</a>
+      <a href="contact.html" class="btn btn-primary btn-sm"><i class="fa-regular fa-paper-plane"></i> Hire Me</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span class="current">Skills</span>
+        </nav>
+        <h1>Skills that turn ideas into <span class="grad-text">working products</span></h1>
+        <p>A practical, project-tested toolkit covering the front end, the back end, mobile apps and design.</p>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" style="padding-top: 48px;" id="skillsPanel">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Technical Proficiency</span>
+          <h2>What I bring to <span class="grad-text">the table</span></h2>
+          <p>Self-assessed proficiency based on real projects. Pick a category to explore.</p>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Skill categories">
+          <button class="tab active" type="button" role="tab" id="tab-frontend" aria-selected="true" aria-controls="frontend" data-tab="frontend"><i class="fa-solid fa-display"></i> Frontend</button>
+          <button class="tab" type="button" role="tab" id="tab-backend" aria-selected="false" aria-controls="backend" data-tab="backend"><i class="fa-solid fa-server"></i> Backend</button>
+          <button class="tab" type="button" role="tab" id="tab-design" aria-selected="false" aria-controls="design" data-tab="design"><i class="fa-solid fa-pen-nib"></i> Mobile &amp; Design</button>
+          <button class="tab" type="button" role="tab" id="tab-tools" aria-selected="false" aria-controls="tools" data-tab="tools"><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; Workflow</button>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-panel active reveal" id="frontend" role="tabpanel" aria-labelledby="tab-frontend">
+          <div class="skill-row" style="--w:92%">
+            <div class="skill-top">
+              <span class="skill-ico cyan"><i class="fa-brands fa-react"></i></span>
+              <div class="skill-meta"><span class="skill-name">React</span><span class="skill-note">Components, hooks &amp; state management</span></div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:88%">
+            <div class="skill-top">
+              <span class="skill-ico">N</span>
+              <div class="skill-meta"><span class="skill-name">Next.js</span><span class="skill-note">SSR, routing &amp; performance</span></div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:93%">
+            <div class="skill-top">
+              <span class="skill-ico amber">JS</span>
+              <div class="skill-meta"><span class="skill-name">JavaScript</span><span class="skill-note">ES6+, DOM &amp; async patterns</span></div>
+              <span class="skill-pct">93%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:84%">
+            <div class="skill-top">
+              <span class="skill-ico cyan">TS</span>
+              <div class="skill-meta"><span class="skill-name">TypeScript</span><span class="skill-note">Typed, safer application code</span></div>
+              <span class="skill-pct">84%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:93%">
+            <div class="skill-top">
+              <span class="skill-ico cyan"><i class="fa-solid fa-wind"></i></span>
+              <div class="skill-meta"><span class="skill-name">Tailwind CSS</span><span class="skill-note">Fast, consistent UI development</span></div>
+              <span class="skill-pct">93%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:95%">
+            <div class="skill-top">
+              <span class="skill-ico violet"><i class="fa-brands fa-html5"></i></span>
+              <div class="skill-meta"><span class="skill-name">HTML &amp; CSS</span><span class="skill-note">Semantic markup &amp; responsive layouts</span></div>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-panel reveal" id="backend" role="tabpanel" aria-labelledby="tab-backend">
+          <div class="skill-row" style="--w:88%">
+            <div class="skill-top">
+              <span class="skill-ico" style="color:#fda4af;"><i class="fa-brands fa-laravel"></i></span>
+              <div class="skill-meta"><span class="skill-name">Laravel</span><span class="skill-note">MVC apps, Eloquent &amp; authentication</span></div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:90%">
+            <div class="skill-top">
+              <span class="skill-ico violet">php</span>
+              <div class="skill-meta"><span class="skill-name">PHP</span><span class="skill-note">OOP, secure forms &amp; sessions</span></div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:84%">
+            <div class="skill-top">
+              <span class="skill-ico emerald"><i class="fa-brands fa-node-js"></i></span>
+              <div class="skill-meta"><span class="skill-name">Node.js</span><span class="skill-note">APIs &amp; server-side JavaScript</span></div>
+              <span class="skill-pct">84%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:87%">
+            <div class="skill-top">
+              <span class="skill-ico cyan"><i class="fa-solid fa-database"></i></span>
+              <div class="skill-meta"><span class="skill-name">MySQL</span><span class="skill-note">Relational schema &amp; query design</span></div>
+              <span class="skill-pct">87%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:82%">
+            <div class="skill-top">
+              <span class="skill-ico violet"><i class="fa-solid fa-plug"></i></span>
+              <div class="skill-meta"><span class="skill-name">REST APIs</span><span class="skill-note">Connecting front ends to services</span></div>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:85%">
+            <div class="skill-top">
+              <span class="skill-ico emerald"><i class="fa-solid fa-shield-halved"></i></span>
+              <div class="skill-meta"><span class="skill-name">Web Security Basics</span><span class="skill-note">Validation, hashing &amp; safe access control</span></div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+
+        <!-- Mobile & Design -->
+        <div class="skill-panel reveal" id="design" role="tabpanel" aria-labelledby="tab-design">
+          <div class="skill-row" style="--w:78%">
+            <div class="skill-top">
+              <span class="skill-ico cyan"><i class="fa-solid fa-mobile-screen-button"></i></span>
+              <div class="skill-meta"><span class="skill-name">Flutter</span><span class="skill-note">Cross-platform mobile apps</span></div>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:90%">
+            <div class="skill-top">
+              <span class="skill-ico violet"><i class="fa-solid fa-pen-nib"></i></span>
+              <div class="skill-meta"><span class="skill-name">UI/UX Design</span><span class="skill-note">Wireframes, flows &amp; usable interfaces</span></div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:85%">
+            <div class="skill-top">
+              <span class="skill-ico amber"><i class="fa-solid fa-palette"></i></span>
+              <div class="skill-meta"><span class="skill-name">Graphic Design</span><span class="skill-note">Brand visuals, posters &amp; social creatives</span></div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:94%">
+            <div class="skill-top">
+              <span class="skill-ico emerald"><i class="fa-solid fa-mobile-screen"></i></span>
+              <div class="skill-meta"><span class="skill-name">Responsive Design</span><span class="skill-note">Mobile-first layouts that adapt everywhere</span></div>
+              <span class="skill-pct">94%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-panel reveal" id="tools" role="tabpanel" aria-labelledby="tab-tools">
+          <div class="skill-row" style="--w:88%">
+            <div class="skill-top">
+              <span class="skill-ico amber"><i class="fa-brands fa-git-alt"></i></span>
+              <div class="skill-meta"><span class="skill-name">Git &amp; GitHub</span><span class="skill-note">Version control &amp; collaboration</span></div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:94%">
+            <div class="skill-top">
+              <span class="skill-ico cyan"><i class="fa-solid fa-terminal"></i></span>
+              <div class="skill-meta"><span class="skill-name">VS Code</span><span class="skill-note">My daily development environment</span></div>
+              <span class="skill-pct">94%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:86%">
+            <div class="skill-top">
+              <span class="skill-ico violet"><i class="fa-solid fa-bug-slash"></i></span>
+              <div class="skill-meta"><span class="skill-name">Debugging &amp; Testing</span><span class="skill-note">Finding issues before users do</span></div>
+              <span class="skill-pct">86%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-row" style="--w:92%">
+            <div class="skill-top">
+              <span class="skill-ico emerald"><i class="fa-solid fa-lightbulb"></i></span>
+              <div class="skill-meta"><span class="skill-name">Problem Solving</span><span class="skill-note">Turning vague requirements into clear plans</span></div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECH GRID ================= -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow center">My Stack</span>
+          <h2>Technologies I <span class="grad-text">work with</span></h2>
+          <p>The tools and languages I rely on to design, build and ship complete products.</p>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-tile reveal"><i class="fa-brands fa-react" style="color:#61dafb"></i><div><strong>React</strong><small>Frontend Library</small></div></div>
+          <div class="tech-tile reveal" data-delay="1"><span class="t-mono" style="background:#fff;color:#000">N</span><div><strong>Next.js</strong><small>React Framework</small></div></div>
+          <div class="tech-tile reveal" data-delay="2"><span class="t-mono" style="background:#f7df1e;color:#111">JS</span><div><strong>JavaScript</strong><small>Core Language</small></div></div>
+          <div class="tech-tile reveal" data-delay="3"><span class="t-mono" style="background:#3178c6">TS</span><div><strong>TypeScript</strong><small>Typed JavaScript</small></div></div>
+          <div class="tech-tile reveal"><i class="fa-solid fa-wind" style="color:#38bdf8"></i><div><strong>Tailwind CSS</strong><small>Utility CSS</small></div></div>
+          <div class="tech-tile reveal" data-delay="1"><i class="fa-brands fa-laravel" style="color:#ff2d20"></i><div><strong>Laravel</strong><small>PHP Framework</small></div></div>
+          <div class="tech-tile reveal" data-delay="2"><span class="t-mono" style="background:#777bb4">php</span><div><strong>PHP</strong><small>Backend Language</small></div></div>
+          <div class="tech-tile reveal" data-delay="3"><i class="fa-brands fa-node-js" style="color:#68a063"></i><div><strong>Node.js</strong><small>Runtime &amp; APIs</small></div></div>
+          <div class="tech-tile reveal"><i class="fa-solid fa-database" style="color:#60a5fa"></i><div><strong>MySQL</strong><small>Relational Database</small></div></div>
+          <div class="tech-tile reveal" data-delay="1"><i class="fa-solid fa-mobile-screen-button" style="color:#54c5f8"></i><div><strong>Flutter</strong><small>Mobile Apps</small></div></div>
+          <div class="tech-tile reveal" data-delay="2"><i class="fa-solid fa-pen-nib" style="color:#c084fc"></i><div><strong>UI/UX Design</strong><small>Interfaces &amp; Flows</small></div></div>
+          <div class="tech-tile reveal" data-delay="3"><i class="fa-brands fa-git-alt" style="color:#f05032"></i><div><strong>Git &amp; GitHub</strong><small>Version Control</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STRENGTHS ================= -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow center">Beyond the Code</span>
+          <h2>Professional <span class="grad-text">strengths</span></h2>
+          <p>The habits and human skills that make working with me smooth from day one.</p>
+        </div>
+        <div class="grid-3">
+          <div class="strength-card reveal">
+            <span class="s-ico"><i class="fa-solid fa-puzzle-piece"></i></span>
+            <div><h3>Problem Solving</h3><p>I enjoy breaking complex requirements into simple, reliable solutions that actually last.</p></div>
+          </div>
+          <div class="strength-card reveal" data-delay="1">
+            <span class="s-ico"><i class="fa-solid fa-broom"></i></span>
+            <div><h3>Clean Code</h3><p>Readable, well-organised code that other developers can pick up and extend easily.</p></div>
+          </div>
+          <div class="strength-card reveal" data-delay="2">
+            <span class="s-ico"><i class="fa-regular fa-comments"></i></span>
+            <div><h3>Communication</h3><p>Clear updates and honest timelines, explained in plain language — no jargon walls.</p></div>
+          </div>
+          <div class="strength-card reveal">
+            <span class="s-ico"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <div><h3>Attention to Detail</h3><p>Pixel-level care in the interface and edge cases in the logic behind it.</p></div>
+          </div>
+          <div class="strength-card reveal" data-delay="1">
+            <span class="s-ico"><i class="fa-regular fa-clock"></i></span>
+            <div><h3>Time Management</h3><p>Deadlines respected, priorities kept clear and progress always visible.</p></div>
+          </div>
+          <div class="strength-card reveal" data-delay="2">
+            <span class="s-ico"><i class="fa-solid fa-people-group"></i></span>
+            <div><h3>Team Collaboration</h3><p>Comfortable working alongside designers, testers and stakeholders towards one goal.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="cta-band reveal">
+          <span class="cta-blob b1" aria-hidden="true"></span>
+          <span class="cta-blob b2" aria-hidden="true"></span>
+          <span class="eyebrow center">Put My Skills to Work</span>
+          <h2>Need these skills on <span class="grad-text">your next project?</span></h2>
+          <p>Tell me what you're building and I'll suggest the right approach, stack and timeline — free of charge.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="projects.html" class="btn btn-ghost btn-lg"><i class="fa-solid fa-diagram-project"></i> See Them in Action</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Muhammad Asim — Home">
+            <img class="logo-mark" src="assets/img/logo-mark.svg" width="42" height="42" alt="">
+            <span class="logo-text"><strong>Muhammad Asim</strong><small>Web Developer</small></span>
+          </a>
+          <p>Turning ideas into fast, beautiful and reliable digital products — from first sketch to final launch.</p>
+          <div class="social-row">
+            <a href="https://wa.me/923719112070" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:muhammadasimwajid@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            <a href="tel:+923719112070" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="services.html">Services</a>
+          <a href="experience.html">Experience</a>
+          <a href="cv.html">Curriculum Vitae</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Get in touch</h4>
+          <a href="mailto:muhammadasimwajid@gmail.com">muhammadasimwajid@gmail.com</a>
+          <a href="https://wa.me/923719112070" target="_blank" rel="noopener">+92 371 9112070</a>
+          <span class="footer-loc"><i class="fa-solid fa-location-dot"></i> Abbottabad, Pakistan</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Muhammad Asim. All rights reserved.</span>
+        <span class="footer-motto">Dream <b>&bull;</b> Code <b>&bull;</b> Innovate</span>
+        <span>Crafted with <i class="fa-solid fa-heart"></i> by Muhammad Asim</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/923719112070" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

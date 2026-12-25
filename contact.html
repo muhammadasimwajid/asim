@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Muhammad Asim | Web Developer &amp; Software Engineer</title>
+  <meta name="description" content="Contact Muhammad Asim for web development, software development, UI/UX design and digital marketing projects. Email, WhatsApp or send a message directly.">
+  <meta name="author" content="Muhammad Asim">
+  <meta name="theme-color" content="#05070f">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Muhammad Asim — Home">
+        <img class="logo-mark" src="assets/img/logo-mark.svg" width="42" height="42" alt="">
+        <span class="logo-text"><strong>Muhammad Asim</strong><small>Web Developer</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i>Home</a>
+        <a href="about.html"><i class="fa-regular fa-user" aria-hidden="true"></i>About</a>
+        <a href="skills.html"><i class="fa-solid fa-code" aria-hidden="true"></i>Skills</a>
+        <a href="projects.html"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>Projects</a>
+        <a href="services.html"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Services</a>
+        <a href="experience.html"><i class="fa-solid fa-timeline" aria-hidden="true"></i>Experience</a>
+        <a href="contact.html" class="active" aria-current="page"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i>Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#contactForm" class="btn btn-primary btn-sm header-cta">Hire Me <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Mobile">
+      <a href="index.html"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="about.html"><i class="fa-regular fa-user"></i>About</a>
+      <a href="skills.html"><i class="fa-solid fa-code"></i>Skills</a>
+      <a href="projects.html"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+      <a href="services.html"><i class="fa-solid fa-briefcase"></i>Services</a>
+      <a href="experience.html"><i class="fa-solid fa-timeline"></i>Experience</a>
+      <a href="contact.html" class="active"><i class="fa-regular fa-comment-dots"></i>Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="cv.html" class="btn btn-ghost btn-sm"><i class="fa-regular fa-file-lines"></i> View CV</a>
+      <a href="https://wa.me/923719112070" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><i class="fa-solid fa-chevron-right"></i><span class="current">Contact</span>
+        </nav>
+        <h1>Let's start a <span class="grad-text">conversation</span></h1>
+        <p>Have a project, a question or just an idea you want to talk through? I'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" style="padding-top: 48px;">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Info -->
+          <div class="info-stack reveal">
+            <div class="info-card">
+              <span class="info-icon"><i class="fa-regular fa-envelope"></i></span>
+              <div class="info-body">
+                <h3>Email Me</h3>
+                <a href="mailto:muhammadasimwajid@gmail.com">muhammadasimwajid@gmail.com</a>
+                <small>I usually reply within 24 hours.</small>
+              </div>
+              <button type="button" class="copy-btn" data-copy="muhammadasimwajid@gmail.com" aria-label="Copy email address" title="Copy email address"><i class="fa-regular fa-copy"></i></button>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon green"><i class="fa-brands fa-whatsapp"></i></span>
+              <div class="info-body">
+                <h3>WhatsApp</h3>
+                <a href="https://wa.me/923719112070" target="_blank" rel="noopener">+92 371 9112070</a>
+                <small>The fastest way to reach me.</small>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+923719112070" aria-label="Copy phone number" title="Copy phone number"><i class="fa-regular fa-copy"></i></button>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon rose"><i class="fa-solid fa-location-dot"></i></span>
+              <div class="info-body">
+                <h3>Location</h3>
+                <span class="info-value">Abbottabad, Pakistan</span>
+                <small>Working with clients locally and worldwide.</small>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="info-icon amber"><i class="fa-regular fa-calendar-check"></i></span>
+              <div class="info-body">
+                <h3>Availability</h3>
+                <span class="info-value">Open for freelance projects</span>
+                <small>Project work, long-term collaborations &amp; full-time roles.</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="form-card reveal" data-delay="1">
+            <h3>Send me a message</h3>
+            <p class="form-intro">Fill in the form and choose how you'd like to send it — I'll get back to you as soon as possible.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="field" data-field="name">
+                  <label for="cfName">Full Name <span>*</span></label>
+                  <input class="input" id="cfName" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                  <small class="field-error">Please enter your name.</small>
+                </div>
+                <div class="field" data-field="email">
+                  <label for="cfEmail">Email Address <span>*</span></label>
+                  <input class="input" id="cfEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                  <small class="field-error">Please enter a valid email address.</small>
+                </div>
+                <div class="field" data-field="subject">
+                  <label for="cfSubject">Subject</label>
+                  <input class="input" id="cfSubject" name="subject" type="text" placeholder="e.g. New business website">
+                </div>
+                <div class="field" data-field="budget">
+                  <label for="cfBudget">Project Budget</label>
+                  <select class="input" id="cfBudget" name="budget">
+                    <option value="">Select a range (optional)</option>
+                    <option value="Less than $500">Less than $500</option>
+                    <option value="$500 – $1,500">$500 – $1,500</option>
+                    <option value="$1,500 – $5,000">$1,500 – $5,000</option>
+                    <option value="$5,000+">$5,000+</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </div>
+                <div class="field full" data-field="message">
+                  <label for="cfMessage">Message <span>*</span></label>
+                  <textarea class="input" id="cfMessage" name="message" rows="5" placeholder="Tell me about your project, goals and timeline..." required></textarea>
+                  <small class="field-error">Please write a short message (at least 10 characters).</small>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> Send via Email</button>
+                <button type="button" id="waSend" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Send on WhatsApp</button>
+              </div>
+              <p class="form-note"><i class="fa-solid fa-lock"></i> Your details are only used to reply to your message.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow center">Good to Know</span>
+          <h2>Frequently asked <span class="grad-text">questions</span></h2>
+          <p>Quick answers to the things clients ask me most often before we start working together.</p>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="faq-item reveal">
+            <button class="faq-q" type="button" aria-expanded="false">What services do you offer?<span class="faq-ico"><i class="fa-solid fa-plus"></i></span></button>
+            <div class="faq-a"><div><p>I build modern websites and custom web applications, and I also help with UI/UX design, SEO optimization, digital marketing and graphic design. You can see the full list with details on the <a href="services.html" style="color:#a5b4fc;text-decoration:underline;text-underline-offset:3px;">Services page</a>.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="1">
+            <button class="faq-q" type="button" aria-expanded="false">How long does a typical project take?<span class="faq-ico"><i class="fa-solid fa-plus"></i></span></button>
+            <div class="faq-a"><div><p>It depends on scope. A landing page usually takes a few days, a complete business website around 1–3 weeks, and a custom management system 3–8 weeks depending on the features. Once we discuss your requirements, I'll give you a clear timeline before any work begins.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="2">
+            <button class="faq-q" type="button" aria-expanded="false">How do we get started?<span class="faq-ico"><i class="fa-solid fa-plus"></i></span></button>
+            <div class="faq-a"><div><p>Send me a short message through the form, email or WhatsApp with your idea, main goals and any budget or deadline in mind. I'll reply with questions and suggestions, and if we're a good fit, I'll prepare a clear proposal with scope, timeline and cost.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-q" type="button" aria-expanded="false">Do you work with clients outside Pakistan?<span class="faq-ico"><i class="fa-solid fa-plus"></i></span></button>
+            <div class="faq-a"><div><p>Yes — I work remotely with clients from anywhere. Communication happens over email, WhatsApp or video calls, and I'm happy to adjust to your time zone for meetings and updates.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="1">
+            <button class="faq-q" type="button" aria-expanded="false">How is pricing decided?<span class="faq-ico"><i class="fa-solid fa-plus"></i></span></button>
+            <div class="faq-a"><div><p>Pricing is based on the scope, features and complexity of your project. Most projects are quoted as a fixed price with clear milestones; ongoing or open-ended work can be handled hourly or on a monthly retainer. You'll always know the cost before committing.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal" data-delay="2">
+            <button class="faq-q" type="button" aria-expanded="false">Will I be able to manage the site after launch?<span class="faq-ico"><i class="fa-solid fa-plus"></i></span></button>
+            <div class="faq-a"><div><p>Absolutely. Everything is built to be easy to manage, and on request I'll walk you through updating content, provide a short handover guide and stay available for maintenance and future improvements.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Muhammad Asim — Home">
+            <img class="logo-mark" src="assets/img/logo-mark.svg" width="42" height="42" alt="">
+            <span class="logo-text"><strong>Muhammad Asim</strong><small>Web Developer</small></span>
+          </a>
+          <p>Turning ideas into fast, beautiful and reliable digital products — from first sketch to final launch.</p>
+          <div class="social-row">
+            <a href="https://wa.me/923719112070" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:muhammadasimwajid@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            <a href="tel:+923719112070" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="services.html">Services</a>
+          <a href="experience.html">Experience</a>
+          <a href="cv.html">Curriculum Vitae</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col footer-contact">
+          <h4>Get in touch</h4>
+          <a href="mailto:muhammadasimwajid@gmail.com">muhammadasimwajid@gmail.com</a>
+          <a href="https://wa.me/923719112070" target="_blank" rel="noopener">+92 371 9112070</a>
+          <span class="footer-loc"><i class="fa-solid fa-location-dot"></i> Abbottabad, Pakistan</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Muhammad Asim. All rights reserved.</span>
+        <span class="footer-motto">Dream <b>&bull;</b> Code <b>&bull;</b> Innovate</span>
+        <span>Crafted with <i class="fa-solid fa-heart"></i> by Muhammad Asim</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/923719112070" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

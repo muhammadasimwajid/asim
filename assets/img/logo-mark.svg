@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Muhammad Asim — MA monogram">
+  <title>Muhammad Asim</title>
+  <defs>
+    <linearGradient id="maTile" x1="6" y1="3" x2="58" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset=".5" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <clipPath id="maClip">
+      <rect x="2" y="2" width="60" height="60" rx="18"/>
+    </clipPath>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#maTile)"/>
+  <g clip-path="url(#maClip)">
+    <ellipse cx="24" cy="0" rx="46" ry="22" fill="#ffffff" opacity=".18"/>
+    <ellipse cx="64" cy="66" rx="40" ry="18" fill="#020617" opacity=".22"/>
+  </g>
+  <rect x="2.8" y="2.8" width="58.4" height="58.4" rx="17.2" fill="none" stroke="#ffffff" stroke-opacity=".3" stroke-width="1.6"/>
+  <!-- Continuous MA ligature: the M's last stroke becomes the A's first leg -->
+  <path d="M12.5 42V21.5l9.67 12.7L31.83 21.5V42l9.67-20.5L51.17 42" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36.5 35h10" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round"/>
+  <circle cx="51.6" cy="12.2" r="2.9" fill="#22d3ee" stroke="#0b1020" stroke-width="1.4"/>
+</svg>
