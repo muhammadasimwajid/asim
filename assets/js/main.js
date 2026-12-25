@@ -490,6 +490,7 @@
     fields.forEach(function (field) {
       field.el.addEventListener('input', function () {
         if (field.validate(field.el.value)) setError(field, false);
+        if (statusEl && statusEl.classList.contains('success')) setStatus('', '');
       });
     });
 
@@ -503,10 +504,20 @@
       };
     }
 
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (!validateForm()) return;
-      var data = collect();
+    /* Web3Forms — delivers the message straight to muhammadasimwajid@gmail.com */
+    var FORM_ENDPOINT = 'https://api.web3forms.com/submit';
+    var accessKeyEl = form.querySelector('input[name="access_key"]');
+    var ACCESS_KEY = accessKeyEl ? accessKeyEl.value : '';
+    var submitBtn = $('#cfSubmit');
+    var statusEl = $('#cfStatus');
+    var statusText = statusEl ? $('span', statusEl) : null;
+    var statusIcon = statusEl ? $('i', statusEl) : null;
+    var fallbackEl = $('#cfFallback');
+    var mailtoFallback = $('#cfMailto');
+    var waFallback = $('#cfWaFallback');
+    var sending = false;
+
+    function buildMailto(data) {
       var lines = [
         'Name: ' + data.name,
         'Email: ' + data.email,
@@ -514,23 +525,109 @@
         '',
         data.message,
         '',
-        '— Sent from Muhammad Asim\u2019s portfolio'
+        '\u2014 Sent from Muhammad Asim\u2019s portfolio'
       ].filter(Boolean).join('\n');
-      var href = 'mailto:muhammadasimwajid@gmail.com?subject=' + encodeURIComponent(data.subject) + '&body=' + encodeURIComponent(lines);
-      window.location.href = href;
-      showToast('Opening your email app with the message ready to send\u2026');
+      return 'mailto:muhammadasimwajid@gmail.com?subject=' + encodeURIComponent(data.subject) + '&body=' + encodeURIComponent(lines);
+    }
+
+    function buildWhatsApp(data) {
+      var text = 'Hello Muhammad Asim! \ud83d\udc4b\n\n' +
+        'Name: ' + data.name + '\n' +
+        'Email: ' + data.email + '\n' +
+        (data.budget ? 'Budget: ' + data.budget + '\n' : '') +
+        '\n' + data.message;
+      return 'https://wa.me/923719112070?text=' + encodeURIComponent(text);
+    }
+
+    function setStatus(kind, text) {
+      if (!statusEl) return;
+      statusEl.classList.remove('success', 'error', 'show');
+      if (statusText) statusText.textContent = text || '';
+      if (fallbackEl) fallbackEl.hidden = kind !== 'error';
+      if (!kind) return;
+      statusEl.classList.add('show', kind);
+      if (statusIcon) {
+        statusIcon.className = 'fa-solid ' + (kind === 'success' ? 'fa-circle-check' : 'fa-circle-exclamation');
+      }
+    }
+
+    function setSending(on) {
+      sending = on;
+      if (!submitBtn) return;
+      submitBtn.disabled = on;
+      submitBtn.classList.toggle('is-sending', on);
+      var icon = $('i', submitBtn);
+      var label = $('span', submitBtn);
+      if (icon) icon.className = on ? 'fa-solid fa-circle-notch fa-spin' : 'fa-regular fa-paper-plane';
+      if (label) label.textContent = on ? 'Sending\u2026' : 'Send Message';
+    }
+
+    function sendMessage(data) {
+      var payload = {
+        access_key: ACCESS_KEY,
+        from_name: 'Muhammad Asim Portfolio',
+        subject: data.subject,
+        name: data.name,
+        email: data.email,
+        replyto: data.email,
+        budget: data.budget || 'Not specified',
+        message: data.message,
+        botcheck: false
+      };
+      var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = controller ? setTimeout(function () { controller.abort(); }, 20000) : null;
+      return fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload),
+        signal: controller ? controller.signal : undefined
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (json) {
+          if (!res.ok || !json || json.success !== true) {
+            throw new Error((json && json.message) || ('HTTP ' + res.status));
+          }
+          return json;
+        });
+      }).finally(function () {
+        if (timer) clearTimeout(timer);
+      });
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (sending) return;
+      if (!validateForm()) return;
+      var data = collect();
+      if (mailtoFallback) mailtoFallback.href = buildMailto(data);
+      if (waFallback) waFallback.href = buildWhatsApp(data);
+
+      if (navigator.onLine === false) {
+        setStatus('error', 'You appear to be offline. Check your internet connection and try again, or send the message directly:');
+        showToast('You appear to be offline \u2014 use the fallback options.');
+        return;
+      }
+
+      setSending(true);
+      setStatus('', '');
+      sendMessage(data).then(function () {
+        var firstName = data.name.split(/\s+/)[0];
+        setStatus('success', 'Thanks, ' + firstName + '! Your message has been sent. I\u2019ll reply to ' + data.email + ' soon.');
+        showToast('Message sent successfully \u2014 thank you!');
+        form.reset();
+        fields.forEach(function (field) { setError(field, false); });
+      }).catch(function () {
+        setStatus('error', 'Sorry, your message could not be sent right now. Please try again in a moment, or send it directly:');
+        showToast('Could not send \u2014 please try again or use the fallback options.');
+      }).then(function () {
+        setSending(false);
+      });
     });
 
     if (waBtn) {
       waBtn.addEventListener('click', function () {
         if (!validateForm()) return;
         var data = collect();
-        var text = 'Hello Muhammad Asim! \ud83d\udc4b\n\n' +
-          'Name: ' + data.name + '\n' +
-          'Email: ' + data.email + '\n' +
-          (data.budget ? 'Budget: ' + data.budget + '\n' : '') +
-          '\n' + data.message;
-        var url = 'https://wa.me/923719112070?text=' + encodeURIComponent(text);
+        var url = buildWhatsApp(data);
         window.open(url, '_blank', 'noopener');
         showToast('Opening WhatsApp with your message\u2026');
       });
